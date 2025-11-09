@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Register yourself!</title>
+     <style>
+          body {
+               margin-top: 100px;
+               margin-bottom: 100px;
+               background-image: url(bg.jpg);
+               background-repeat: no-repeat;
+               background-size: cover;
+               background-attachment: fixed;
+               display: flex;
+               align-items: center;
+               justify-content: center;
+               height: 100%;
+               font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          }
+
+
+          form {
+               background: rgba(255, 255, 255, 0.12);
+               backdrop-filter: blur(20px) saturate(180%);
+               -webkit-backdrop-filter: blur(20px) saturate(180%);
+               border: 1px solid rgba(255, 255, 255, 0.4);
+               box-shadow:
+                    inset 0 0 15px rgba(255, 255, 255, 0.823),
+                    0 0 20px rgba(0, 0, 0, 0.5);
+               border-radius: 25px;
+               padding: 40px;
+               color: rgb(60, 60, 60);
+               font-weight: 600;
+               text-shadow: 0 0 3px rgba(255, 255, 255, 0.4);
+               display: flex;
+               flex-direction: column;
+               gap: 15px;
+               width: 420px;
+               transition: all 0.4s ease-in-out;
+          }
+
+          input,
+          textarea {
+               background-color: rgba(255, 255, 255, 0.419);
+               backdrop-filter: blur(10px);
+               padding: 7px;
+               border-radius: 10px;
+               border: none;
+               box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+               font-family: cursive;
+          }
+
+          input:focus,
+          textarea:focus {
+               outline: none;
+               box-shadow: 0 0 20px rgba(97, 97, 97, 0.5);
+          }
+
+          .name {
+               width: 120px;
+          }
+
+          select {
+               background-color: rgba(255, 255, 255, 0.419);
+               backdrop-filter: blur(10px);
+               padding: 7px;
+               border-radius: 10px;
+               border: none;
+               box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+               font-family: cursive;
+               transition: 0.3s ease-out;
+          }
+
+          select:focus {
+               outline: none;
+               box-shadow: 0 0 20px rgba(97, 97, 97, 0.5);
+               border-radius: 30px;
+          }
+
+          .button {
+               background: linear-gradient(-90deg, rgb(114, 180, 200), rgb(84, 128, 209));
+               box-shadow: 0 0 20px rgba(172, 185, 244, 0.827);
+               color: white;
+               padding: 10px;
+               border-radius: 20px;
+               border: none;
+               cursor: pointer;
+               transition: 0.3s ease-out;
+          }
+
+          .button:hover {
+               background: linear-gradient(-90deg, rgba(114, 180, 200, 0.782), rgba(84, 128, 209, 0.618));
+          }
+
+          a {
+               background-color: rgb(240, 248, 255);
+               padding: 10px;
+               font-size: 13px;
+               color: black;
+               border-radius: 20px;
+               text-decoration: none;
+               text-align: center;
+               width: 80px;
+               transition: 0.3s ease-out;
+          }
+
+          a:hover {
+               box-shadow: 0 0 20px rgb(255, 255, 255);
+               background-color: rgba(255, 255, 255, 0.7);
+          }
+     </style>
+</head>
+
+<body>
+     <form>
+          <center>
+               <h1>I'll register u!!</h1>
+               <p>Liquid glass UI</p>
+               <hr>
+          </center>
+          <div class="row">
+               Roll number: &nbsp;&nbsp;
+               <input type="text" placeholder="e.g #543021" required>
+          </div>
+
+          <div>
+               Name: &nbsp;&nbsp;
+               <input class="name" type="text" placeholder="First name" required> |
+               <input class="name" type="text" placeholder="Last name">
+          </div>
+          <div class="row">
+               Father's name: &nbsp;&nbsp;
+               <input type="text" required placeholder="or your guaridan">
+          </div>
+          <div class="row">
+               Mobile number: &nbsp;&nbsp;
+               <input type="tel" placeholder="+923000000000" required>
+          </div>
+          <div class="row">
+               Email: &nbsp;&nbsp;
+               <input type="email" placeholder="Enter your Email" required>
+          </div>
+          <div class="row">
+               Password: &nbsp;&nbsp;
+               <input type="password" placeholder="Password too" required>
+          </div>
+          <div class="row">
+               Gender: &nbsp;&nbsp;
+               <input type="radio" name="gender">Male
+               <input type="radio" name="gender">Female
+          </div>
+          <div class="row">
+               Department: &nbsp;&nbsp;
+               <input type="checkbox">CSE
+               <input type="checkbox">IT
+               <input type="checkbox">ECE
+               <input type="checkbox">CIVIL
+               <input type="checkbox">MECH
+          </div>
+          <div class="row">
+               Courses: &nbsp;&nbsp;
+               <select name="" id=" required">
+                    <option value="">select courses</option>
+                    <option value="">Web development</option>
+                    <option value="">App development</option>
+                    <option value="">Flutter UI</option>
+                    <option value="">Graphic designing</option>
+                    <option value="">Video editing</option>
+                    <option value="">Motion graphics</option>
+                    <option value="">Blender</option>
+                    <option value="">VFX</option>
+               </select>
+          </div>
+          <div class="row">
+               Your pic: &nbsp;&nbsp;
+               <input type="file" name="" id="">
+          </div>
+          <div class="row">
+               City: &nbsp;&nbsp;
+               <input type="text" placeholder="e.g karachi">
+          </div>
+          <div class="row">
+               Adress: &nbsp;&nbsp;
+               <textarea name="" id="" placeholder="e.g london,dubai??" required></textarea>
+          </div>
+          <input type="submit" class="button" value="register">
+     </form>
+
+</body>
+
+</html>
